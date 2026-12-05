@@ -4,8 +4,8 @@ using namespace std;
 class Solution {
 public:
     string resultingString(string s) {
-        //ans.reserve(s.size()); -> Runtime Optimization
         string ans;
+        //ans.reserve(s.size()); -> Runtime Optimization
         //for (char c : s) -> Simplest way to iterate a string here in cpp
         for(int i=0; i < s.length(); i++) {
             if(!ans.empty()) {
