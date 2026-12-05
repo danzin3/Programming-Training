@@ -8,6 +8,11 @@
 - Beecrowd questions solved in both cpp and JavaScript languages.
 - A short comparative way to use a modern JS in programming challenges.
 
+## LeetCode
+- 1_LeetCode/* is the folder destinated to store LeetCode solutions.
+- The img files (.png) are the problem description, input/output examples and constraints.
+- *_Solution.cpp are the source code file.
+
 ### Conclusion
 I hope this material help you!
 Thanks for the view.
